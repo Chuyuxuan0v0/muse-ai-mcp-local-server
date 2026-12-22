@@ -1,0 +1,12 @@
+{
+  "root": "D:\\CodeProject",
+  "port": 8787,
+  "dashboardPort": 8788,
+  "dashboardHost": "127.0.0.1",
+  "bind": "",
+  "writeEnabled": true,
+  "execEnabled": true,
+  "logRetentionDays": 14,
+  "maxExecTimeoutMs": 900000,
+  "defaultExecTimeoutMs": 300000
+}

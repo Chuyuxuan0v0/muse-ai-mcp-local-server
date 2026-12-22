@@ -1,0 +1,15 @@
+{
+  "name": "muse-ai-mcp-local-server",
+  "version": "1.0.0",
+  "description": "Local project access & shell execution server for AI assistant (大肥鱼) over Tailscale with real-time Web Dashboard and structured logging",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "dev": "node --watch src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "private": true
+}
